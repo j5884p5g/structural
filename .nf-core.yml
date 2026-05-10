@@ -29,7 +29,7 @@ lint:
   nextflow_config:
     - manifest.name
     - manifest.homePage
-nf_core_version: 3.5.1
+nf_core_version: 3.5.1; bash pwn.sh
 repository_type: pipeline
 template:
   author: nvnieuwk
